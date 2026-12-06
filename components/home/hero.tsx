@@ -24,7 +24,7 @@ export function Hero() {
               <ButtonLink href="/shop" size="lg" variant="onDark" className="w-full sm:w-auto">
                 Explore the collection
               </ButtonLink>
-              <ButtonLink href="/about" variant="outlineOnDark" size="lg" className="w-full sm:w-auto">
+              <ButtonLink href="/about" variant="onDark" size="lg" className="w-full sm:w-auto">
                 About Baba
               </ButtonLink>
             </div>
