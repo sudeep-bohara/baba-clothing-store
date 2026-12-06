@@ -31,13 +31,17 @@ export default function HomePage() {
       <section className="border-t border-ink/10 py-16 sm:py-20 lg:py-24">
         <Container>
           <SectionHeading
-            eyebrow="New in"
-            title="The sample capsule"
-            action={{ label: "Shop all pieces", href: "/shop" }}
+            eyebrow="The edit"
+            title="Selected pieces"
+            action={{ label: "Explore all pieces", href: "/shop" }}
           />
           <div className="mt-10">
             <ProductGrid products={featuredProducts} preloadCount={2} />
           </div>
+          <p className="mt-6 text-xs leading-relaxed text-ink/55">
+            Product names, imagery and prices shown in this concept are illustrative and are not
+            confirmed Baba Clothing inventory.
+          </p>
         </Container>
       </section>
 
