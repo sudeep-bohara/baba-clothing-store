@@ -10,26 +10,27 @@ export function Hero() {
       <Container className="grid min-h-[640px] items-center gap-8 py-10 sm:py-14 lg:min-h-[min(780px,calc(100svh-5rem))] lg:grid-cols-[0.92fr_1.08fr] lg:gap-14 lg:py-16">
         <div className="order-2 lg:order-1">
           <Reveal distance={18}>
-            <p className="text-label text-paper/60">Baba Clothing · Your style, your identity</p>
+            <p className="text-label text-paper/60">Baba Clothing · Your style, Your identity.</p>
             <h1 className="mt-7 max-w-[12ch] text-display text-[clamp(3.5rem,9vw,7.4rem)] leading-[0.86] text-paper">
-              Made to
+              Streetwear
               <br />
-              <span className="italic text-paper/65">stand apart.</span>
+              <span className="italic text-paper/65">with identity.</span>
             </h1>
             <p className="mt-8 max-w-md text-base leading-relaxed text-paper/70 sm:text-lg">
-              A closer look at everyday streetwear. Discover the Baba Clothing concept,
-              shaped around confident silhouettes and a distinct monochrome identity.
+              Oversized fits. Easy proportions. A point of view that is entirely your own.
+              Explore the Baba Clothing concept, built around everyday streetwear and a
+              distinct monochrome identity.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <ButtonLink href="/shop" size="lg" variant="onDark" className="w-full sm:w-auto">
-                Explore the collection
+                Explore the edit
               </ButtonLink>
               <ButtonLink href="/about" variant="onDark" size="lg" className="w-full sm:w-auto">
                 About Baba
               </ButtonLink>
             </div>
             <p className="mt-10 max-w-sm text-[0.625rem] uppercase leading-relaxed tracking-[0.18em] text-paper/45">
-              Independent storefront concept · Product imagery and catalogue are illustrative
+              Independent storefront concept · Imagery and products are illustrative
             </p>
           </Reveal>
         </div>
