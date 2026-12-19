@@ -3,9 +3,9 @@
 @theme {
   --color-ink: #0a0a0a;
   --color-charcoal: #171717;
-  --color-line: #2a2a2a;
-  --color-muted: #a3a3a3;
-  --color-bone: #f4f2ee;
+  --color-line: #e6e3df;
+  --color-muted: #77736e;
+  --color-bone: #f3f1ed;
   --color-paper: #ffffff;
 
   --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, -apple-system,
@@ -56,7 +56,7 @@
 @utility text-label {
   font-size: 0.6875rem;
   line-height: 1.1;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   font-weight: 500;
 }
@@ -69,7 +69,7 @@
 }
 
 @utility photo {
-  filter: grayscale(1) contrast(1.04);
+  filter: saturate(0.94) contrast(1.02);
 }
 
 @keyframes marquee {
@@ -113,7 +113,6 @@
   }
 }
 
-/* Scroll reveals rely on an intersection observer, which print never fires. */
 @media print {
   * {
     opacity: 1 !important;
